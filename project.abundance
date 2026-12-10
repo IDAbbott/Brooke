@@ -92,7 +92,7 @@
         },
         {
           "name": "height",
-          "ioValue": 6
+          "ioValue": 3
         }
       ]
     },
@@ -333,14 +333,14 @@
         },
         {
           "name": "Part Name",
-          "ioValue": "XmasArlen",
-          "currentEquation": "XmasArlen"
+          "ioValue": "XmasBrooke",
+          "currentEquation": "XmasBrooke"
         }
       ],
       "type": null,
       "resolution": 96,
       "importIndex": 0,
-      "partName": "XmasArlen"
+      "partName": "XmasBrooke"
     },
     {
       "atomType": "GitHubMolecule",
