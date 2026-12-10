@@ -26,13 +26,13 @@
     },
     {
       "atomType": "Rectangle",
-      "x": 0.1527,
-      "y": 0.3681,
+      "x": 0.1569,
+      "y": 0.3362,
       "uniqueID": "id-284",
       "ioValues": [
         {
           "name": "x length",
-          "ioValue": 110
+          "ioValue": 140
         },
         {
           "name": "y length",
@@ -42,8 +42,8 @@
     },
     {
       "atomType": "Text",
-      "x": 0.0926,
-      "y": 0.4915,
+      "x": 0.0429,
+      "y": 0.4979,
       "uniqueID": "id-292",
       "ioValues": [
         {
@@ -67,13 +67,13 @@
     },
     {
       "atomType": "Rectangle",
-      "x": 0.1501,
+      "x": 0.1484,
       "y": 0.2532,
       "uniqueID": "id-297",
       "ioValues": [
         {
           "name": "x length",
-          "ioValue": 120
+          "ioValue": 150
         },
         {
           "name": "y length",
@@ -125,7 +125,7 @@
         },
         {
           "name": "xDist",
-          "ioValue": -58
+          "ioValue": -70
         },
         {
           "name": "yDist",
@@ -581,6 +581,43 @@
       "y": 0.1,
       "uniqueID": "id-524",
       "options": []
+    },
+    {
+      "atomType": "Equation",
+      "x": 0.1372,
+      "y": 0.1149,
+      "uniqueID": "id-527",
+      "name": "x + y",
+      "ioValues": [
+        {
+          "name": "x",
+          "ioValue": 140
+        },
+        {
+          "name": "y",
+          "ioValue": 10,
+          "currentEquation": "10"
+        }
+      ],
+      "currentEquation": "x + y"
+    },
+    {
+      "atomType": "Equation",
+      "x": 0.1081,
+      "y": 0.4021,
+      "uniqueID": "id-531",
+      "name": "x / y",
+      "ioValues": [
+        {
+          "name": "x",
+          "ioValue": 140
+        },
+        {
+          "name": "y",
+          "ioValue": -2
+        }
+      ],
+      "currentEquation": "x / y"
     }
   ],
   "allConnectors": [
@@ -668,6 +705,31 @@
       "ap2Name": "remove",
       "ap1ID": "id-374",
       "ap2ID": "id-370"
+    },
+    {
+      "ap2Name": "x length",
+      "ap1ID": "id-524",
+      "ap2ID": "id-284"
+    },
+    {
+      "ap2Name": "x",
+      "ap1ID": "id-524",
+      "ap2ID": "id-527"
+    },
+    {
+      "ap2Name": "x",
+      "ap1ID": "id-524",
+      "ap2ID": "id-531"
+    },
+    {
+      "ap2Name": "x length",
+      "ap1ID": "id-527",
+      "ap2ID": "id-297"
+    },
+    {
+      "ap2Name": "xDist",
+      "ap1ID": "id-531",
+      "ap2ID": "id-309"
     }
   ],
   "unitsKey": "MM",
