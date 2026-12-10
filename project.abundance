@@ -7,7 +7,7 @@
   "ioValues": [
     {
       "name": "Input",
-      "ioValue": 140
+      "ioValue": 145
     }
   ],
   "topLevel": true,
@@ -32,7 +32,7 @@
       "ioValues": [
         {
           "name": "x length",
-          "ioValue": 140
+          "ioValue": 145
         },
         {
           "name": "y length",
@@ -73,7 +73,7 @@
       "ioValues": [
         {
           "name": "x length",
-          "ioValue": 150
+          "ioValue": 155
         },
         {
           "name": "y length",
@@ -125,11 +125,11 @@
         },
         {
           "name": "xDist",
-          "ioValue": -70
+          "ioValue": -72.5
         },
         {
           "name": "yDist",
-          "ioValue": -20
+          "ioValue": -18
         },
         {
           "name": "zDist",
@@ -177,7 +177,7 @@
         },
         {
           "name": "xDist",
-          "ioValue": -60
+          "ioValue": -72.5
         },
         {
           "name": "yDist",
@@ -213,7 +213,7 @@
         },
         {
           "name": "xDist",
-          "ioValue": -75
+          "ioValue": 0
         },
         {
           "name": "yDist",
@@ -591,7 +591,7 @@
       "ioValues": [
         {
           "name": "x",
-          "ioValue": 140
+          "ioValue": 145
         },
         {
           "name": "y",
@@ -610,7 +610,7 @@
       "ioValues": [
         {
           "name": "x",
-          "ioValue": 140
+          "ioValue": 145
         },
         {
           "name": "y",
@@ -618,6 +618,251 @@
         }
       ],
       "currentEquation": "x / y"
+    },
+    {
+      "atomType": "GitHubMolecule",
+      "x": 0.2624,
+      "y": 0.7936,
+      "uniqueID": "id-546",
+      "name": "Scale",
+      "ioValues": [
+        {
+          "name": "Geometry",
+          "ioValue": 10
+        },
+        {
+          "name": "Scale Factor",
+          "ioValue": 10
+        }
+      ],
+      "topLevel": false,
+      "allAtoms": [
+        {
+          "atomType": "Output",
+          "x": 0.98,
+          "y": 0.5,
+          "uniqueID": "id-536",
+          "ioValues": [
+            {
+              "name": "number or geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ]
+        },
+        {
+          "atomType": "Input",
+          "x": 0.0165,
+          "y": 0.1,
+          "uniqueID": "id-537",
+          "name": "Geometry",
+          "type": "geometry",
+          "options": []
+        },
+        {
+          "atomType": "Input",
+          "x": 0.0165,
+          "y": 0.16,
+          "uniqueID": "id-538",
+          "name": "Scale Factor",
+          "type": "number",
+          "options": []
+        },
+        {
+          "atomType": "Code",
+          "x": 0.5359,
+          "y": 0.6739,
+          "uniqueID": "id-539",
+          "ioValues": [
+            {
+              "name": "inputShape",
+              "ioValue": 10
+            },
+            {
+              "name": "scaleFactor",
+              "ioValue": 10
+            }
+          ],
+          "interpreterVersion": 0,
+          "code": " \n      //Inputs:[inputShape, scaleFactor]\n      //This defines the molecules inputs and creates variables with the same names which can be referenced in the code\n      \n      //Takes the address and gets the shape from the library\n      let importedShape = library[inputShape]\n\n      let scaledShape = await Scale(inputShape, scaleFactor);\n      \n      \n      //Shapes stored in the library have tags, a color, a plane, and a bill of materials like this. We don't modify them here\n      let shape1 = {\n        geometry: [scaledShape],\n        tags: importedShape.tags,\n        color: importedShape.color,\n        plane: importedShape.plane,\n        bom: importedShape.bom\n      }\n      \n      return shape1\n      \n      \n      \n          /**\n          To Use the Code Atom, enter your inputs to the input list a.e Inputs:[shape, height]\n          If your input is connected to another atom with a replicad geometry you can access its geometry by looking up its ID in your library. a.e library[Input1].geometry[0] \n          Use any replicad available methods to modify your geometry. Learn more about all of the available methods at \n          https://replicad.xyz/docs/introapp/UserGuide.html \n          Return a replicad object that includes geometry, color, tags and plane. \n      \n      \n          Example Code Atom:\n      \n            Inputs:[shape, x];\n      \n            let finalShape = library[shape].geometry[0].clone.translate[x,0,0]\n      \n            return {geometry: finalShape, color: library[shape].color, plane: library[shape].plane, tags: library[shape].tags }\n      \n            - See more examples at _______ \n      \n      \n          */\n      "
+        },
+        {
+          "atomType": "Circle",
+          "x": 0.2832,
+          "y": 0.2764,
+          "uniqueID": "id-540",
+          "ioValues": [
+            {
+              "name": "diameter",
+              "ioValue": 10
+            }
+          ]
+        },
+        {
+          "atomType": "Extrude",
+          "x": 0.4154,
+          "y": 0.2547,
+          "uniqueID": "id-541",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "height",
+              "ioValue": 10
+            }
+          ]
+        },
+        {
+          "atomType": "Code",
+          "x": 0.5148,
+          "y": 0.4534,
+          "uniqueID": "id-542",
+          "ioValues": [
+            {
+              "name": "inputShape",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "scaleFactor",
+              "ioValue": 3
+            }
+          ],
+          "interpreterVersion": 0,
+          "code": " \n      //Inputs:[inputShape, scaleFactor]\n      //This defines the molecules inputs and creates variables with the same names which can be referenced in the code\n      \n      //Takes the address and gets the shape from the library\n      let importedShape = library[inputShape]\n\n      let scaledShape = await Scale(inputShape, scaleFactor);\n      \n      \n      //Shapes stored in the library have tags, a color, a plane, and a bill of materials like this. We don't modify them here\n      let shape1 = {\n        geometry: [scaledShape],\n        tags: importedShape.tags,\n        color: importedShape.color,\n        plane: importedShape.plane,\n        bom: importedShape.bom\n      }\n      \n      return shape1\n      \n      \n      \n          /**\n          To Use the Code Atom, enter your inputs to the input list a.e Inputs:[shape, height]\n          If your input is connected to another atom with a replicad geometry you can access its geometry by looking up its ID in your library. a.e library[Input1].geometry[0] \n          Use any replicad available methods to modify your geometry. Learn more about all of the available methods at \n          https://replicad.xyz/docs/introapp/UserGuide.html \n          Return a replicad object that includes geometry, color, tags and plane. \n      \n      \n          Example Code Atom:\n      \n            Inputs:[shape, x];\n      \n            let finalShape = library[shape].geometry[0].clone.translate[x,0,0]\n      \n            return {geometry: finalShape, color: library[shape].color, plane: library[shape].plane, tags: library[shape].tags }\n      \n            - See more examples at _______ \n      \n      \n          */\n      "
+        },
+        {
+          "atomType": "Assembly",
+          "x": 0.7304,
+          "y": 0.3727,
+          "uniqueID": "id-543",
+          "ioValues": [
+            {
+              "name": "makeDisjoint",
+              "ioValue": true
+            },
+            {
+              "name": "Shape 1",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape 2",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ]
+        },
+        {
+          "atomType": "Move",
+          "x": 0.6263,
+          "y": 0.2733,
+          "uniqueID": "id-544",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "xDist",
+              "ioValue": 0
+            },
+            {
+              "name": "yDist",
+              "ioValue": 30
+            },
+            {
+              "name": "zDist",
+              "ioValue": 0
+            }
+          ]
+        },
+        {
+          "atomType": "Readme",
+          "x": 0.8176,
+          "y": 0.2981,
+          "uniqueID": "id-545",
+          "name": "README",
+          "ioValues": [
+            {
+              "name": "value",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ],
+          "readMeText": "Readme text here",
+          "global": true
+        }
+      ],
+      "allConnectors": [
+        {
+          "ap2Name": "inputShape",
+          "ap1ID": "id-537",
+          "ap2ID": "id-539"
+        },
+        {
+          "ap2Name": "scaleFactor",
+          "ap1ID": "id-538",
+          "ap2ID": "id-539"
+        },
+        {
+          "ap2Name": "number or geometry",
+          "ap1ID": "id-539",
+          "ap2ID": "id-536"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-540",
+          "ap2ID": "id-541"
+        },
+        {
+          "ap2Name": "inputShape",
+          "ap1ID": "id-541",
+          "ap2ID": "id-542"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-541",
+          "ap2ID": "id-544"
+        },
+        {
+          "ap2Name": "Shape 1",
+          "ap1ID": "id-542",
+          "ap2ID": "id-543"
+        },
+        {
+          "ap2Name": "Shape 2",
+          "ap1ID": "id-544",
+          "ap2ID": "id-543"
+        }
+      ],
+      "parentRepo": {
+        "contentURL": "https://raw.githubusercontent.com/BarbourSmith/Scale/master/project.abundance?sanitize=true",
+        "dateCreated": "2025-06-26T17:06:11Z",
+        "dateModified": "2026-08-11T01:08:13Z",
+        "description": "Scales the input 2D or 3D geometry by the scale factor",
+        "forks": 1,
+        "githubMoleculesUsed": [],
+        "html_url": "https://github.com/BarbourSmith/Scale",
+        "lastFoundGit": "2026-12-10T02:23:39.015Z",
+        "likes": 0,
+        "owner": "BarbourSmith",
+        "pngURL": "https://raw.githubusercontent.com/BarbourSmith/Scale/master/project.png?sanitize=true",
+        "privateRepo": false,
+        "pullRequests": [],
+        "ranking": 3,
+        "readme": "https://raw.githubusercontent.com/BarbourSmith/Scale/master/README.md?sanitize=true",
+        "searchField": "scale barboursmith scales the input 2d or 3d geometry by the scale factor ",
+        "svgURL": "https://raw.githubusercontent.com/BarbourSmith/Scale/master/project.svg?sanitize=true",
+        "topMoleculeID": "",
+        "topics": [],
+        "userRanking": 0.2,
+        "userSetAsThumbnail": false,
+        "yyyy": 2025,
+        "repoName": "Scale",
+        "isLocal": false
+      },
+      "lastReloadedFromGithubAt": 1796893188211,
+      "unitsKey": "Unitless",
+      "fileTypeVersion": 1,
+      "scaleToProjectUnits": true
     }
   ],
   "allConnectors": [
@@ -730,6 +975,11 @@
       "ap2Name": "xDist",
       "ap1ID": "id-531",
       "ap2ID": "id-309"
+    },
+    {
+      "ap2Name": "xDist",
+      "ap1ID": "id-531",
+      "ap2ID": "id-333"
     }
   ],
   "unitsKey": "MM",
