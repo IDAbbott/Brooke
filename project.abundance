@@ -48,8 +48,7 @@
       "ioValues": [
         {
           "name": "Font Size",
-          "ioValue": 44,
-          "currentEquation": "44"
+          "ioValue": 44
         },
         {
           "name": "Text",
@@ -580,6 +579,7 @@
       "x": 0.0165,
       "y": 0.1,
       "uniqueID": "id-524",
+      "type": "number",
       "options": []
     },
     {
@@ -595,8 +595,7 @@
         },
         {
           "name": "y",
-          "ioValue": 10,
-          "currentEquation": "10"
+          "ioValue": 10
         }
       ],
       "currentEquation": "x + y"
@@ -621,18 +620,18 @@
     },
     {
       "atomType": "GitHubMolecule",
-      "x": 0.2624,
-      "y": 0.7936,
+      "x": 0.211,
+      "y": 0.8319,
       "uniqueID": "id-546",
       "name": "Scale",
       "ioValues": [
         {
           "name": "Geometry",
-          "ioValue": 10
+          "ioValue": "__GEOMETRY_INPUT__"
         },
         {
           "name": "Scale Factor",
-          "ioValue": 10
+          "ioValue": 0.8
         }
       ],
       "topLevel": false,
@@ -675,11 +674,11 @@
           "ioValues": [
             {
               "name": "inputShape",
-              "ioValue": 10
+              "ioValue": "__GEOMETRY_INPUT__"
             },
             {
               "name": "scaleFactor",
-              "ioValue": 10
+              "ioValue": 0.8
             }
           ],
           "interpreterVersion": 0,
@@ -863,6 +862,22 @@
       "unitsKey": "Unitless",
       "fileTypeVersion": 1,
       "scaleToProjectUnits": true
+    },
+    {
+      "atomType": "Difference",
+      "x": 0.2976,
+      "y": 0.8362,
+      "uniqueID": "id-677",
+      "ioValues": [
+        {
+          "name": "retain",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "remove",
+          "ioValue": "__GEOMETRY_INPUT__"
+        }
+      ]
     }
   ],
   "allConnectors": [
@@ -942,9 +957,14 @@
       "ap2ID": "id-374"
     },
     {
-      "ap2Name": "geometry",
+      "ap2Name": "Geometry",
       "ap1ID": "id-370",
-      "ap2ID": "id-333"
+      "ap2ID": "id-546"
+    },
+    {
+      "ap2Name": "retain",
+      "ap1ID": "id-370",
+      "ap2ID": "id-677"
     },
     {
       "ap2Name": "remove",
@@ -979,6 +999,16 @@
     {
       "ap2Name": "xDist",
       "ap1ID": "id-531",
+      "ap2ID": "id-333"
+    },
+    {
+      "ap2Name": "remove",
+      "ap1ID": "id-546",
+      "ap2ID": "id-677"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-677",
       "ap2ID": "id-333"
     }
   ],
