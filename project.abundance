@@ -7,7 +7,7 @@
   "ioValues": [
     {
       "name": "Input",
-      "ioValue": 142
+      "ioValue": 139
     }
   ],
   "topLevel": true,
@@ -32,7 +32,7 @@
       "ioValues": [
         {
           "name": "x length",
-          "ioValue": 142
+          "ioValue": 139
         },
         {
           "name": "y length",
@@ -42,13 +42,13 @@
     },
     {
       "atomType": "Text",
-      "x": 0.0429,
-      "y": 0.4979,
+      "x": 0.042,
+      "y": 0.5021,
       "uniqueID": "id-292",
       "ioValues": [
         {
           "name": "Font Size",
-          "ioValue": 44
+          "ioValue": 44.2
         },
         {
           "name": "Text",
@@ -72,7 +72,7 @@
       "ioValues": [
         {
           "name": "x length",
-          "ioValue": 152
+          "ioValue": 149
         },
         {
           "name": "y length",
@@ -108,12 +108,11 @@
         },
         {
           "name": "xDist",
-          "ioValue": -71
+          "ioValue": -69.5
         },
         {
           "name": "yDist",
-          "ioValue": -19,
-          "currentEquation": "-19"
+          "ioValue": -20.5
         },
         {
           "name": "zDist",
@@ -133,7 +132,7 @@
         },
         {
           "name": "xDist",
-          "ioValue": -71
+          "ioValue": -69.5
         },
         {
           "name": "yDist",
@@ -267,8 +266,8 @@
     },
     {
       "atomType": "Export",
-      "x": 0.6964,
-      "y": 0.7638,
+      "x": 0.6947,
+      "y": 0.7702,
       "uniqueID": "id-380",
       "ioValues": [
         {
@@ -548,7 +547,7 @@
       "ioValues": [
         {
           "name": "x",
-          "ioValue": 142
+          "ioValue": 139
         },
         {
           "name": "y",
@@ -566,7 +565,7 @@
       "ioValues": [
         {
           "name": "x",
-          "ioValue": 142
+          "ioValue": 139
         },
         {
           "name": "y",
@@ -891,8 +890,8 @@
     },
     {
       "atomType": "Extrude",
-      "x": 0.3533,
-      "y": 0.5489,
+      "x": 0.3928,
+      "y": 0.517,
       "uniqueID": "id-825",
       "ioValues": [
         {
