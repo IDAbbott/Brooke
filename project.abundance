@@ -837,8 +837,8 @@
     },
     {
       "atomType": "Extrude",
-      "x": 0.3684,
-      "y": 0.2787,
+      "x": 0.3688,
+      "y": 0.2596,
       "uniqueID": "id-811",
       "ioValues": [
         {
